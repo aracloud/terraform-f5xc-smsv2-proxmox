@@ -1,5 +1,5 @@
 locals {
-  f5xc_sms_name = format("%s-site-%s", var.prefix, random_id.id.hex)
+  f5xc_sms_name = format("%s-ce-kvm-%s", var.prefix, random_id.id.hex)
 }
 
 variable "prefix" {}
