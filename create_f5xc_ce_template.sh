@@ -3,12 +3,12 @@
 # then click the elipses ('...') and then 'Copy Image Name'.  That will give you the latest version of the 
 # download URL, so the wget command example below can be updated accordingly:
 #
-# wget https://vesio.blob.core.windows.net/releases/rhel/9/x86_64/images/securemeshV2/f5xc-ce-9.2024.44-20250102051113.qcow2
+# wget https://vesio.blob.core.windows.net/releases/rhel/9/x86_64/images/securemeshV2/f5xc-ce-crt-20261001-0155-9.2026.27-20261106193141.qcow2
 #
 # Run this on proxmox server!
 
 # adjust full path to downloaded qcow2 file, target template id and storage ..
-qcow2=/root/f5xc-ce-9.2025.17-20250422074005.qcow2
+qcow2=/root/f5xc-ce-crt-20261001-0155-9.2026.27-20261106193141.qcow2
 id=9000
 # storage=cephpool
 storage=swdata
