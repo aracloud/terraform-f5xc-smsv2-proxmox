@@ -13,14 +13,16 @@ id=9000
 # storage=cephpool
 storage=swdata
 
-echo "resizing image to 100G ..."
-qemu-img resize $qcow2 100G
+echo "resizing image ..."
+qemu-img resize $qcow2 200G
 echo "destroying existing VM $id (if present) ..."
 qm destroy $id
 echo "creating vm template $id from $image .."
-qm create $id --memory 16384 --net0 virtio,bridge=vmbr0 --scsihw virtio-scsi-pci
-qm set $id --name f5xc-ce-template-2025-17
-qm set $id --scsi0 $storage:0,import-from=$qcow2
+qm create $id --memory 32768 --net0 virtio,bridge=vmbr0 --scsihw virtio-scsi-pci
+qm set $id --name f5xc-ce-template
+qm set $id --scsi0 $storage:0,import-from=$qcow2,format=qcow2
 qm set $id --boot order=scsi0
+qm set $id --cpu host
+qm set $id --cores 4
 qm set $id --serial0 socket --vga serial0
 qm template $id
