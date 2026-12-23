@@ -4,6 +4,7 @@
 This Terraform project deploys following items: 
 - CE single NIC Host in **PROXMOX** connected to F5 SaaS platform
 - Virtual Server in **F5 Saas** including WAF profile
+- Docker host or K3s cluster needs to be preinstalled individually
 
 This repository is for demo or PoC show cases only!
 
