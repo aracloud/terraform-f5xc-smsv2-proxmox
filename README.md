@@ -1,8 +1,7 @@
 # F5 SaaS (RE-CE) demo with terraform on Proxmox (latest version)
 
 ## Overview
-This Terraform project deploys following items:
-- Docker host with Demo application (DVWA) on **PROXMOX** 
+This Terraform project deploys following items: 
 - CE single NIC Host in **PROXMOX** connected to F5 SaaS platform
 - Virtual Server in **F5 Saas** including WAF profile
 
