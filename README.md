@@ -1,4 +1,4 @@
-# F5 SaaS (RE-CE) demo with terraform on Proxmox (6.2.4)
+# F5 SaaS (RE-CE) demo with terraform on Proxmox (latest version)
 
 ## Overview
 This Terraform project deploys following items:
