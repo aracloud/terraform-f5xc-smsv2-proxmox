@@ -14,6 +14,10 @@ used for several objects for naming convention.
 
 ---
 
+## Traffic Flow
+
+![Client to XC Regional Edge load balancer, then via the XC origin pool and CE site to Docker or a K3s NodePort Service](docs/traffic-flow.svg)
+
 ## Getting Started
 The modules are available here : https://registry.terraform.io/providers/volterraedge/volterra/latest
 
